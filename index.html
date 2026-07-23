@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vinicius Candido  — Designer Gráfica &amp; Diretora de Arte</title>
+  <meta name="description" content="Portfólio de Iara Vasques, designer gráfica e diretora de arte. Branding, ilustração, UI/UX e motion com muita cor e personalidade.">
+
+  <!-- Fontes: uma serifada expressiva + uma sans moderna + uma mono para detalhes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor customizado -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#topo" class="nav__logo">IV<span class="nav__logo-dot">.</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#sobre" class="nav__link">Sobre</a></li>
+        <li><a href="#portfolio" class="nav__link">Trabalhos</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main id="topo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <div class="hero__scribble" aria-hidden="true">
+        <svg viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 30C20 5 40 5 55 30C70 55 90 55 105 30C120 5 140 5 155 30C170 55 190 55 198 32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <p class="hero__eyebrow reveal">Portfólio — 2026</p>
+
+      <h1 class="hero__title">
+        <span class="reveal">Vinicius </span>
+        <span class="hero__title-serif reveal">Candido</span>
+      </h1>
+
+      <p class="hero__role reveal">Desenvolvedor Trainee | Designer Gráfico |&amp; Marketing Digital | </p>
+
+      <p class="hero__tagline reveal">Eu desenho ideias que dão vontade de tocar —
+        marcas com voz, cor com propósito e um pouquinho de bagunça organizada.</p>
+
+      <a href="#portfolio" class="hero__scroll reveal" aria-label="Ver trabalhos">
+        <span>Ver trabalhos</span>
+        <span class="hero__scroll-icon" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="about" id="sobre">
+      <div class="about__tag reveal">
+        <span class="tag-badge">quem faz</span>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__portrait reveal">
+          <div class="about__portrait-shape"></div>
+          <span class="about__portrait-label">est. 2016 — SP, Brasil</span>
+        </div>
+
+        <div class="about__content">
+          <h2 class="about__title reveal">
+            Design é a forma que eu encontrei de <span class="hl">gritar</span> sem levantar a voz.
+          </h2>
+
+          <p class="about__text reveal">
+            Comecei rabiscando cadernos na aula de matemática e nunca mais parei. Hoje
+            construo identidades visuais, ilustrações e interfaces para marcas que não
+            têm medo de cor, textura e um certo exagero editorial. Acredito em processos
+            colaborativos, referências ousadas e detalhes que fazem alguém parar o scroll.
+          </p>
+
+          <p class="about__text reveal">
+            Trabalho na fronteira entre o gráfico e o digital: um cartaz pode virar
+            motion, uma paleta pode virar UI. Meu trabalho já passou por branding,
+            editorial, ilustração autoral e produtos digitais — sempre com a mesma
+            obsessão por ritmo visual e personalidade.
+          </p>
+
+          <ul class="about__skills reveal">
+            <li>Branding</li>
+            <li>Ilustração</li>
+            <li>Photoshop</li>
+            <li>Marketing Digital</li>
+            <li>Desenvolvedor Trainee</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFÓLIO ===================== -->
+    <section class="portfolio" id="portfolio">
+      <div class="portfolio__header reveal">
+        <span class="tag-badge">trabalhos</span>
+        <h2 class="portfolio__title">Coisas que eu <span class="hl-serif">fiz</span> com carinho</h2>
+      
+      </div>
+
+      <!-- Galeria automática (imagens carregadas a partir da pasta fotos/) -->
+      <div class="gallery" id="gallery" aria-live="polite">
+        <!-- cards inseridos via JS -->
+      </div>
+
+      <p class="gallery__empty" id="galleryEmpty">Sua galeria está vazia. Adicione o primeiro trabalho acima ✦</p>
+    </section>
+      <!-- ===================== CONTATO ===================== 
+    <section class="contact" id="contato">
+      <div class="contact__blob" aria-hidden="true"></div>
+
+      <div class="contact__header reveal">
+        <span class="tag-badge tag-badge--light">bora conversar</span>
+        <h2 class="contact__title">Tem um projeto <span class="hl">na cabeça</span>?</h2>
+        <p class="contact__subtitle">Me conta a ideia — pode vir crua, a gente lapida junto.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="contact-form__row">
+          <div class="contact-form__field">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Como posso te chamar?" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          </div>
+        </div>
+
+        <div class="contact-form__field">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" placeholder="Conta um pouco sobre o projeto..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--secondary">Enviar mensagem</button>
+
+        <p class="contact-form__status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+  -->
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <p>© 2026 Iara Vasques. Feito com café, cor e um pouco de teimosia.</p>
+    <a href="#topo" class="site-footer__top">voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
